@@ -52,7 +52,7 @@ return -1;
 					return true;
 				}
 			}
-			return false;hdh
+			return false;
 		}
 		public static List<Double> sortScores(List<Double> results){
 			List<Double> sorted = new ArrayList<>(results);
